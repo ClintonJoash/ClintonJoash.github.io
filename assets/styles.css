@@ -10,3 +10,57 @@
 .media-badge{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;width:96px;height:96px;border-radius:22px;background:linear-gradient(145deg,#78f0c2,#8ea8ff);color:#0b1220;font-size:30px;font-weight:800;box-shadow:0 0 40px rgba(120,240,194,.25)}
 .media-badge span{font:8px "DM Mono",monospace;letter-spacing:.14em;margin-top:4px}
 .incident-visual{background:linear-gradient(135deg,#183142,#0f1826)}
+
+/* In-Depth Experience Pillars, Attributes & Competency Matrix */
+.attributes-wrap{margin-top:46px;padding-top:34px;border-top:1px solid #dce2ec}
+.attributes-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.attributes-grid>div{background:#fff;border:1px solid #dfe6ef;border-radius:9px;padding:14px}
+.attributes-grid strong{display:block;font-size:12px;color:#172236;margin-bottom:4px}
+.attributes-grid span{display:block;font-size:11px;color:#5b677b;line-height:1.55}
+
+.pillar-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.kpa-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.pillar-card{border:1px solid var(--line);background:rgba(255,255,255,.028);border-radius:10px;padding:19px}
+.pillar-code{display:inline-block;font:9px "DM Mono",monospace;letter-spacing:.12em;color:var(--accent);background:rgba(120,240,194,.08);padding:4px 7px;border-radius:4px;margin-bottom:10px}
+.pillar-card h4{font-size:13px;color:var(--ink);margin:0 0 10px;letter-spacing:-.01em}
+.pillar-list{margin:0;padding-left:16px;color:#a5b2c5;font-size:11.5px;line-height:1.7;display:flex;flex-direction:column;gap:6px}
+.pillar-list strong{color:#e6edf8}
+.pillar-list em{color:var(--accent);font-style:normal}
+
+.comp-table-wrap{overflow-x:auto;border-radius:12px;border:1px solid #dfe6ef;background:#fff}
+.comp-table{width:100%;border-collapse:collapse;font-size:12px;text-align:left}
+.comp-table th{font:10px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#61748e;background:#f4f7fb;padding:14px 16px;border-bottom:1px solid #dfe6ef}
+.comp-table td{padding:13px 16px;border-bottom:1px solid #eef2f7;color:#334155;vertical-align:middle}
+.comp-table tr:last-child td{border-bottom:0}
+.lvl-badge{display:inline-block;font:9.5px "DM Mono",monospace;padding:4px 8px;border-radius:5px;white-space:nowrap}
+.lvl-practical{background:#e2f9ef;color:#0f6b4a}
+.lvl-exposure{background:#e8efff;color:#2846a8}
+.lvl-foundational{background:#fef3c7;color:#92400e}
+.lvl-training{background:#f1f5f9;color:#475569}
+
+/* Dark CV Card Enhancements */
+.cv-card{color:var(--ink)}
+.cv-card h3{font-size:21px;color:var(--ink);margin:0 0 4px}
+.cv-card h4{font-size:13px;color:var(--accent);margin:0 0 8px}
+.cv-text{color:#b4c1d4;font-size:12.5px;line-height:1.78;margin:0}
+.cv-role-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap;margin-top:16px}
+.cv-subgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.cv-subblock{border:1px solid var(--line);background:rgba(255,255,255,.025);border-radius:9px;padding:15px}
+.cv-subblock ul,.cv-list{margin:0;padding-left:17px;color:#b4c1d4;font-size:12px;line-height:1.7;display:flex;flex-direction:column;gap:5px}
+.cv-subblock strong,.cv-list strong{color:#eef4fc}
+.cv-divider{border:0;border-top:1px solid var(--line);margin:26px 0}
+.cv-card .comp-table-wrap{border-color:var(--line);background:rgba(11,18,32,.55)}
+.dark-table th{background:rgba(255,255,255,.04);color:var(--accent);border-bottom-color:var(--line)}
+.dark-table td{color:#c5d1e2;border-bottom-color:var(--line)}
+.dark-table td:first-child{color:#eef4fc;font-weight:700}
+
+@media(max-width:960px){.attributes-grid{grid-template-columns:repeat(2,1fr)}.kpa-grid{grid-template-columns:1fr}}
+@media(max-width:740px){.pillar-grid,.cv-subgrid,.attributes-grid{grid-template-columns:1fr}}
+
+@media print{
+  .site-header,.footer{display:none!important}
+  body.cv-page{background:#fff!important;color:#111!important}
+  .cv-card,.cv-subblock,.cv-card .comp-table-wrap{background:#fff!important;color:#111!important;border:1px solid #ccc!important;box-shadow:none!important}
+  .cv-card h3,.cv-card h4,.cv-text,.cv-subblock ul,.cv-list,.dark-table th,.dark-table td,.dark-table td:first-child,.company,.company span,.mono-label{color:#111!important}
+  .experience-tag{color:#111!important;border-color:#999!important}
+}
